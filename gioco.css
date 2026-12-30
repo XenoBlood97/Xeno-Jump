@@ -233,5 +233,6 @@ body.menu #app{}
 #hs .msg:empty{visibility:hidden}#hs .msg{color:#fff;min-height:22px;width:fit-content;margin:0 auto 10px;padding:2px 14px;border-radius:14px;background:#14285acc;font-size:16px;text-shadow:0 2px 0 #14285a}
 
 /* niente aggiornamento trascinando verso il basso */
-html,body{overscroll-behavior:none!important}
+html,body{height:100%!important;overflow:hidden!important;overscroll-behavior:none!important}
+#app{height:100vh!important;height:100dvh!important;min-height:0!important;overflow-x:hidden!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch}
 #xj,#me,#hm,#hs,#set,#app{overscroll-behavior:contain!important}
